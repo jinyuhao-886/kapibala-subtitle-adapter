@@ -1,0 +1,14 @@
+[build]
+  command = "mkdir -p public"
+  publish = "public"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/v1/search"
+  to = "/.netlify/functions/search"
+  status = 200
+
+[[redirects]]
+  from = "/v1/download"
+  to = "/.netlify/functions/download"
+  status = 200
